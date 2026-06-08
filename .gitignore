@@ -1,0 +1,61 @@
+# Python cache and local tooling
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local datasets and large raw archives
+dataset/*.csv
+archive/
+archive.zip
+*.pkl
+*.joblib
+
+# Experiment outputs and checkpoints
+results/
+checkpoints/
+logs/
+*.pt
+*.pth
+*.ckpt
+
+# GitHub release scope: exclude plotting and non-core research helper scripts
+plotting/
+reports/
+paper/
+scripts/*
+!scripts/
+!scripts/train_drafegat.py
+!scripts/check_cyber_data_adapter.py
+!scripts/run_cyber_baselines.py
+
+# Local reports and bulky generated office files
+*.docx
+*.pptx
+~$*
+/*.md
+!README.md
+/*.csv
+baseline_1.py
+
+# Root-level downloaded papers and generated images
+/*.pdf
+/*.png
+/*.jpg
+/*.jpeg
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

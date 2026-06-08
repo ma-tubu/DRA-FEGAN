@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+pyod>=2.0
+xgboost>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+kaggle>=1.6
+python-docx>=1.1
+tabulate>=0.9

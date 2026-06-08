@@ -1,0 +1,9 @@
+-r requirements.txt
+jupyter>=1.0
+ipykernel>=6.0
+nbconvert>=7.0
+imbalanced-learn>=0.12
+shap>=0.45
+# tensorflow is only needed for baseline_1.py / deep-learning notebooks.
+# It is large; install it separately if you really want to run those cells:
+# tensorflow>=2.16

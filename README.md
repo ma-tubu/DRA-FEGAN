@@ -113,18 +113,6 @@ Implemented baselines include KNN Distance, Diagonal Gaussian, SVM, Random Fores
 
 ---
 
-## Citation
-
-Citation information will be updated after the paper is publicly available.
-
-```bibtex
-@misc{liu2026drafegat,
-  title  = {Denoising Residual-Aware Feature-Entity Graph Attention Network for Traffic Anomaly Detection},
-  author = {Liu, Yang and Kou, Xiaoran and Sun, Peng and Boukerche, Azzedine},
-  year   = {2026}
-}
-```
-
 ---
 
 <div align="center">

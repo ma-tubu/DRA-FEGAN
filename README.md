@@ -11,7 +11,7 @@
 ---
 
 <p align="center">
-  <img src="assets/fig01_pipeline_overview.pdf" width="920" alt="DRA-FEGAT pipeline">
+  <img src="assets/fig01_pipeline_overview.png" width="920" alt="DRA-FEGAT pipeline">
 </p>
 
 <div align="center">
